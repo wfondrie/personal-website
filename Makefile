@@ -1,4 +1,4 @@
-all: env jupyter serve
+all: env serve
 
 ## Install Dependencies
 env: env.yaml
