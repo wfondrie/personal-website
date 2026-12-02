@@ -80,3 +80,5 @@ vignettes/*.pdf
 # End of https://www.toptal.com/developers/gitignore/api/r,hugo
 
 /.quarto/
+
+**/*.quarto_ipynb

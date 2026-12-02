@@ -18,7 +18,7 @@ footnotereturnlinkcontents = "↩"
 
 [params]
   name = "William E Fondrie"
-  description = "Data Science @ Talus Bio"
+  description = "AI @ Talus Bio"
   footer = """\
     &copy; [William E. Fondrie](https://willfondrie.com) 2018--{Year}\
     """
@@ -26,7 +26,7 @@ footnotereturnlinkcontents = "↩"
 
   [[params.social]]
     name = "bluesky"
-    url = "https://bsky.app/profile/willfondrie.com"
+    url = "https://bsky.app/profile/wfondrie.com"
 
   [[params.social]]
     name = "github"
