@@ -1,5 +1,15 @@
 project:
   type: hugo
+  # Only Quarto sources are rendered; plain .md posts go straight to Hugo.
+  # The legacy computational posts below are excluded: their rendered index.md
+  # and figures are committed and should not change (they need R, which is not
+  # part of the uv environment).
+  render:
+    - "**/*.qmd"
+    - "**/*.ipynb"
+    - "!content/post/2019-02-08-an-intuitive-look-at-the-xcorr-score-function-in-proteomics/"
+    - "!content/post/2019-07-21-an-ode-to-waffle-fries/"
+    - "!content/post/2022-01-08-how-to-use-r-packages-in-python/"
 
 format:
   hugo-md:
