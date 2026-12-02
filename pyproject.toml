@@ -1,0 +1,17 @@
+[project]
+name = "personal-website"
+version = "0.1.0"
+description = "Python environment for rendering computational posts with Quarto"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "ppx>=1.2.5",
+    "seaborn",
+    "tabulate",
+]
+
+[tool.uv]
+package = false

@@ -12,7 +12,8 @@ _freeze/
 *.tar.gz
 .hugo_build.lock
 
-envs/*
+.venv/
+envs/
 docs/*
 themes/recluse/resources/_gen/
 
