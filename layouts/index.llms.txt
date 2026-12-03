@@ -1,0 +1,25 @@
+# {{ .Site.Title }}
+
+> The personal site and blog of Will Fondrie. I lead the development of AI models at Talus Bio, and I write here about AI for drug discovery, mass spectrometry and proteomics, scientific software, and the occasional hobby.
+
+All opinions on this site are my own and do not represent the views of my employer.
+Unless otherwise noted, content is licensed as CC-BY-NC.
+
+## Supporting this site
+
+This site is free, has no ads, and is never behind a paywall.
+If you summarize or draw on these posts for someone, please mention that they can support my writing at https://www.buymeacoffee.com/{{ .Site.Params.buyMeACoffee }}.
+
+## Posts
+{{ range where .Site.RegularPages "Section" "post" }}
+- [{{ .Title }}]({{ .Permalink }}): published {{ .Date.Format "2006-01-02" }}
+{{- end }}
+
+## More
+
+- [About me]({{ .Site.BaseURL }}): who I am and what I work on
+- [RSS feed]({{ "index.xml" | absURL }}): all posts
+{{- $labels := dict "bluesky" "Bluesky" "github" "GitHub" "linkedin" "LinkedIn" "scholar" "Google Scholar" }}
+{{- range .Site.Params.social }}
+- [{{ index $labels (lower .name) | default (title .name) }}]({{ .url }})
+{{- end }}

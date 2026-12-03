@@ -75,3 +75,14 @@ footnotereturnlinkcontents = "↩"
 [module]
   [[module.imports]]
     path = "github.com/wfondrie/hugo-marmot"
+
+# llms.txt: a plain-text description of the site for language models,
+# rendered from layouts/index.llms.txt.
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "llms"]
