@@ -1,0 +1,6 @@
+# Everyone is welcome here: search engines, AI crawlers, and agents
+# browsing on someone's behalf.
+User-agent: *
+Allow: /
+
+Sitemap: https://wfondrie.com/sitemap.xml

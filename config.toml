@@ -1,4 +1,4 @@
-baseurl = "/"
+baseurl = "https://wfondrie.com/"
 publishDir = "docs"
 languageCode = "en-us"
 defaultContentLanguage = "en"
@@ -20,7 +20,7 @@ footnotereturnlinkcontents = "↩"
   name = "William E Fondrie"
   description = "AI @ Talus Bio"
   footer = """\
-    &copy; [William E. Fondrie](https://willfondrie.com) 2018--{Year}\
+    &copy; [William E. Fondrie](https://wfondrie.com) 2018--{Year}\
     """
   buyMeACoffee = "wfondrie"
 
