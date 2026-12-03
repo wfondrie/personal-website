@@ -10,6 +10,14 @@ Computational posts are rendered with Quarto, using a Python environment managed
 
 Site-wide settings (social links, Buy Me a Coffee, etc.) live under `[params]` in `config.toml`. The home page is `content/_index.md`.
 
+A few site-level files sit outside the theme because their content is specific to this site:
+
+- `static/robots.txt`: allows all crawlers and agents, and lists the sitemap.
+- `layouts/index.llms.txt`: template for `/llms.txt`, a plain-text description of the site for language models (output format defined under `[outputFormats.llms]` and `[outputs]` in `config.toml`). The post list is generated, so new posts appear automatically.
+- `layouts/_default/rss.xml`: overrides Hugo's built-in RSS template to add a short "support my writing" note to the channel and each item.
+
+Netlify builds with the Hugo version pinned in `netlify.toml` (0.110), which is much older than a typical local install, so templates must work on both.
+
 ## Content model
 
 Posts live in `content/post/` (permalinks: `/:year/:month/:title/`). Most are page bundles in `YYYY-MM-DD-slug/`, with images (e.g. `cover.webp`) alongside `index.md` and referenced by relative path; a few older posts are single files like `2023-02-25-my-year-in-books.md`. Kinds of source:
