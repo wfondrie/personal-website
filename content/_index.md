@@ -18,7 +18,6 @@ I also serve as a deacon and run the soundboard at our church, [Cross & Crown](h
 
 {{% button "CV" "fondrie_cv.pdf" %}}
 {{% button "Posts" "post/" %}}
-{{% button "Posters" "posters/" %}}
 {{% button "Google Scholar" "https://scholar.google.com/citations?user=sagQuRkAAAAJ" %}}
 
 ## About This Site  
